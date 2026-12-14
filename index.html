@@ -1,1 +1,72 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 25px;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>My First HTML Project</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! My name is Madhusudhan.</p>
+        <p>I am an Engineering Student interested in AI and ML.</p>
+
+        <h2>My Skills</h2>
+        <p>HTML | CSS | Java | Python | C</p>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <p id="message"></p>
+    </section>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "Welcome! Thanks for visiting my website.";
+        }
+    </script>
+
+</body>
+</html>
